@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📝 Todo List
 
-## Getting Started
+할 일을 관리하고, 진행 상태 및 상세 정보를 확인할 수 있는 Todo 서비스입니다.
+Next.js(App Router)와 TypeScript를 기반으로 구현되었습니다.
 
-First, run the development server:
+---
+
+## 🛠 기술 스택
+
+* **Framework**: Next.js 16 (App Router)
+* **Language**: TypeScript
+* **Styling**: Tailwind CSS
+* **State Management**: React Hooks (useState, useEffect)
+* **API 통신**: Fetch API
+
+---
+
+## 📂 프로젝트 구조
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+src/
+  app/
+    page.tsx                 # 메인 페이지
+    items/
+      [itemId]/page.tsx     # 상세 페이지
+
+  components/
+    common/
+      Button.tsx
+      Input.tsx
+      TextArea.tsx
+    todo/
+      TodoInputBar.tsx
+      TodoItem.tsx
+      TodoSection.tsx
+
+  lib/
+    api/
+      items.ts              # API 통신 로직
+
+  types/
+    item.ts                # 타입 정의
+
+  utils/
+    file.ts                # 파일 검증 유틸
+
+public/
+  large.svg
+  todo.svg
+  done.svg
+  todo-empty.svg
+  done-empty.svg
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ✨ 주요 기능
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+* 할 일 추가 및 목록 조회
+* 진행 중 / 완료 상태 관리
+* 상세 페이지에서 메모 및 이미지 수정
+* 항목 삭제 기능
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 🎨 구현 포인트
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+* 공용 컴포넌트(Button, Input, TextArea) 분리
+* 버튼 상태에 따른 스타일 분기 처리
+* TODO / DONE 섹션별 empty UI 구현
+* SVG를 활용한 UI 요소 구성
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🔌 API 연동
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+* 항목 생성 / 조회 / 수정 / 삭제
+* 이미지 업로드 기능 제공
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
