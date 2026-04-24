@@ -4,6 +4,7 @@ import TodoItem from "@/components/todo/TodoItem";
 interface TodoSectionProps {
   title: "TO DO" | "DONE"; 
   items: ItemListItem[];
+  emptyImageSrc: string;
   emptyMessage: string;
   emptyImageAlt: string;
   emptyText: React.ReactNode;
