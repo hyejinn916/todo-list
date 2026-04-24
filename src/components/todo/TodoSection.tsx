@@ -1,4 +1,3 @@
-
 import { ItemListItem } from "@/types/item";
 import TodoItem from "@/components/todo/TodoItem";
 
@@ -51,6 +50,7 @@ export default function TodoSection({
               key={item.id}
               item={item}
               onToggleComplete={onToggleComplete}
+              href={`/items/${item.id}`}
             />
           ))}
         </ul>
