@@ -5,7 +5,6 @@ interface TodoSectionProps {
   title: "TO DO" | "DONE"; 
   items: ItemListItem[];
   emptyImageSrc: string;
-  emptyMessage: string;
   emptyImageAlt: string;
   emptyText: React.ReactNode;
   onToggleComplete: (item: ItemListItem) => void;
